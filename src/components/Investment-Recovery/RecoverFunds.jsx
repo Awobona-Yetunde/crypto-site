@@ -1,0 +1,33 @@
+import { Wallet } from "lucide-react";
+import React from "react";
+import Card from "../Card";
+
+const RecoverFunds = () => {
+  return (
+    <section className="py-16 px-4 md:px-8 lg:px-16 bg-gray-50">
+      <div className="max-w-6xl mx-auto">
+        <div className="mb-12 flex items-start gap-4 md:gap-8">
+          <div className="flex-1">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Recover Your Funds Lost to Investment Scams
+            </h2>
+          </div>
+          <div className="w-0.5 bg-blue-600 h-24 md:h-32 flex-shrink-0 hidden sm:block"></div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <Card
+            Icon="Wallet"
+            title="What Are Investment Scams?"
+            text="Investment scams are fraudulent schemes designed to trick individuals into investing in fake or worthless projects. These scams often promise high returns with little risk, exploiting the trust and optimism of investors. Common types of investment scams include fake initial coin offerings (ICOs), Ponzi schemes, high-yield investment programs (HYIPs), and cloud mining scams. Scammers use sophisticated tactics to make their schemes appear legitimate, such as creating professional-looking websites, publishing fake whitepapers, and even using paid endorsements from influencers. Once they’ve collected enough funds, they disappear, leaving investors with nothing but empty promises.
+            "
+
+            // bgColor={index === 0 ? "bg-blue-50" : "bg-white"}
+          />
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default RecoverFunds;
